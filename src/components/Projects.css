@@ -1,0 +1,112 @@
+/* =========================
+   PROJECTS SECTION BASE
+========================= */
+
+.projects {
+  min-height: 100vh;
+  padding: 6rem 6%;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.projects h2 {
+  text-align: center;
+  font-size: 2.6rem;
+  margin-bottom: 3rem;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+}
+
+/* Project card */
+.project-box {
+  border-radius: 16px;
+  padding: 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+              background-color 0.3s ease, color 0.3s ease;
+}
+
+.project-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.2);
+}
+
+.project-box img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+.project-box h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.project-description {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1.2rem;
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark .projects {
+  background-color: #000000;
+  color: #e3e8f9;
+}
+
+body.dark .project-box {
+  background: linear-gradient(135deg, #1a1a1a, #242424);
+}
+
+body.dark .project-box h3 {
+  color: #93c5fd;
+}
+
+body.dark .project-description {
+  color: #cbd5e1;
+}
+
+/* =========================
+   LIGHT MODE
+========================= */
+
+body.light .projects {
+  background-color: #cdeef8;
+  color: #0f172a;
+}
+
+body.light .project-box {
+  background-color: #ffffff;
+}
+
+body.light .project-box h3 {
+  color: #2563eb;
+}
+
+body.light .project-description {
+  color: #334155;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .projects {
+    padding: 4rem 5%;
+  }
+
+  .projects h2 {
+    font-size: 2.1rem;
+  }
+}

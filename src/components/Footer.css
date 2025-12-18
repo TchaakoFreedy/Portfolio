@@ -1,0 +1,125 @@
+/* =========================
+   FOOTER BASE
+========================= */
+
+.footer {
+  padding: 4rem 5% 2rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Brand */
+.footer-brand h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.footer-brand p {
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 320px;
+}
+
+/* Links */
+.footer-links h3,
+.footer-social h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.6rem;
+}
+
+.footer-links a {
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+/* Social */
+.social-icons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.social-icons a {
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+/* Bottom */
+.footer-bottom {
+  text-align: center;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark .footer {
+  background-color: #000000;
+  color: #e3e8f9;
+}
+
+body.dark .footer-links a,
+body.dark .social-icons a {
+  color: #93c5fd;
+}
+
+body.dark .footer-links a:hover,
+body.dark .social-icons a:hover {
+  color: #3b82f6;
+}
+
+/* =========================
+   LIGHT MODE
+========================= */
+
+body.light .footer {
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+body.light .footer-links a,
+body.light .social-icons a {
+  color: #e2e8f0;
+}
+
+body.light .footer-links a:hover,
+body.light .social-icons a:hover {
+  color: #38bdf8;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .social-icons {
+    align-items: center;
+  }
+}
